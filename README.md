@@ -53,7 +53,8 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 </p>
 
 ---
-![Github Activity Graph](https://mysterious-depths-79545.herokuapp.com/graph?username=robotjellyzone&theme=synthwave-84)
+
+[![Robotjelly's Additional GitHub stats](https://github-stats-extended.vercel.app/api?username=robotjellyzone&custom_title=Additional%20Stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=swift)](https://github.com/robotjellyzone)
 
 ---
 📌 **Top Repositories :**
@@ -73,7 +74,7 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 
 ### Contribution activity
 
-[![GitHub activity graph for robotjellyzone](https://github-readme-activity-graph.vercel.app/graph?username=robotjellyzone&theme=github-compact)](https://github.com/robotjellyzone)
+[![robotjellyzone's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=robotjellyzone&theme=dracula&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 **📝Blogs :**
 ---
