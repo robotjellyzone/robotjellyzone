@@ -72,7 +72,9 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 3. 💪 Opened PR [#964](https://github.com/keras-team/keras-io/pull/964) in [keras-team/keras-io](https://github.com/keras-team/keras-io)
 <!--END_SECTION:activity-->
 
-### Contribution activity
+---
+## **Contribution activity :**
+---
 
 [![robotjellyzone's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=robotjellyzone&theme=dracula&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
@@ -83,7 +85,7 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 **📈 Other Stats :**
 ---
 
-![visitors](https://visitor-badge.glitch.me/badge?page_id=robotjellyzone.readme&left_color=green&right_color=red) [![Repos Badge](https://badges.pufler.dev/repos/robotjellyzone)](https://badges.pufler.dev) [![Commits Badge](https://badges.pufler.dev/commits/all/robotjellyzone)](https://badges.pufler.dev) ![Profile Views](https://komarev.com/ghpvc/?username=robotjellyzone&color=ff69b4)
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=robotjellyzone.visitor-badge&left_color=%23342d2d&right_color=%23cd85d6&logo=github) [![Repos Badge](https://badges.pufler.dev/repos/robotjellyzone)](https://badges.pufler.dev) [![Commits Badge](https://badges.pufler.dev/commits/all/robotjellyzone)](https://badges.pufler.dev) ![Profile Views](https://komarev.com/ghpvc/?username=robotjellyzone&color=ff69b4)
 
 ![Github Followers](https://img.shields.io/github/followers/robotjellyzone?style=social) ![Github Stars](https://img.shields.io/github/stars/robotjellyzone?style=social)
 
