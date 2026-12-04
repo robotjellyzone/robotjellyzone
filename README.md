@@ -32,7 +32,7 @@ A project focused on analyzing sentiment in movie reviews. See the repository fo
 |[![Robotjelly's GitHub stats](https://github-readme-stats.vercel.app/api?username=robotjellyzone&count_private=true&show_icons=true&theme=solarized-light&include_all_commits=true&hide_title=true)](https://github.com/robotjellyzone)|![streak](https://github-readme-streak-stats.herokuapp.com/?user=robotjellyzone&theme=solarized-light)|
 |---------------------------------------|--------------------------------------------|
 
-|[![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=robotjellyzone&layout=compact&theme=highcontrast)](https://github.com/robotjellyzone)|
+[![WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=robotjelly&layout=compact&theme=highcontrast)](https://wakatime.com/@robotjelly)
 
 ## Technologies and areas of expertise
 
