@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Update a README section with recent commits from the owner's public events."""
+"""Update a README section with recent public commits and push activity."""
 
-from datetime import datetime
+from datetime import datetime, timezone
 import json
 import os
 from pathlib import Path
 import re
 import sys
 from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 README = Path("README.md")
@@ -16,9 +17,9 @@ END = "<!--END_SECTION:commits-->"
 MAX_COMMITS = 10
 
 
-def fetch_public_events(username: str, token: str) -> list[dict]:
+def github_get(url: str, token: str) -> dict | list:
     request = Request(
-        f"https://api.github.com/users/{username}/events/public?per_page=100",
+        url,
         headers={
             "Accept": "application/vnd.github+json",
             "Authorization": f"Bearer {token}",
@@ -30,6 +31,27 @@ def fetch_public_events(username: str, token: str) -> list[dict]:
         return json.load(response)
 
 
+def fetch_public_events(username: str, token: str) -> list[dict]:
+    """Fetch public events, which capture commits from recent pushes."""
+    return github_get(
+        f"https://api.github.com/users/{username}/events/public?per_page=100", token
+    )
+
+
+def fetch_recent_public_commits(username: str, token: str) -> list[dict]:
+    """Search public commits authored by the user, including those absent from events."""
+    query = urlencode(
+        {
+            "q": f"author:{username}",
+            "sort": "committer-date",
+            "order": "desc",
+            "per_page": 100,
+        }
+    )
+    result = github_get(f"https://api.github.com/search/commits?{query}", token)
+    return result.get("items", [])
+
+
 def markdown_text(value: str) -> str:
     # Keep a commit's subject on one line and avoid breaking Markdown links.
     value = " ".join(value.split())
@@ -37,10 +59,25 @@ def markdown_text(value: str) -> str:
     return value or "(no commit message)"
 
 
-def recent_commits(events: list[dict], username: str) -> list[tuple[str, str, str, str]]:
-    commits = []
-    seen = set()
+def commit_entry(repo: str, sha: str, message: str, created_at: str) -> tuple[datetime, str, str]:
+    try:
+        date_time = datetime.fromisoformat(created_at.replace("Z", "+00:00"))
+        date = date_time.strftime("%Y-%m-%d")
+        sort_time = date_time.astimezone(timezone.utc)
+    except (ValueError, TypeError):
+        date = "Date unavailable"
+        sort_time = datetime.min.replace(tzinfo=timezone.utc)
 
+    short_sha = sha[:7]
+    commit_url = f"https://github.com/{repo}/commit/{sha}"
+    repo_url = f"https://github.com/{repo}"
+    subject = markdown_text(message.splitlines()[0] if message else "")
+    line = f"- **{date}** · [{repo}]({repo_url}) · [{subject} ({short_sha})]({commit_url})"
+    return sort_time, sha, line
+
+
+def recent_commits(events: list[dict], username: str) -> list[tuple[datetime, str, str]]:
+    commits = []
     for event in events:
         if event.get("type") != "PushEvent":
             continue
@@ -48,28 +85,26 @@ def recent_commits(events: list[dict], username: str) -> list[tuple[str, str, st
         if not repo:
             continue
         created_at = event.get("created_at", "")
-        try:
-            date = datetime.fromisoformat(created_at.replace("Z", "+00:00")).strftime("%Y-%m-%d")
-        except ValueError:
-            date = "Date unavailable"
-
         for commit in event.get("payload", {}).get("commits", []):
             sha = commit.get("sha", "")
-            if not sha or sha in seen or not commit.get("distinct", True):
-                continue
-            seen.add(sha)
-            short_sha = sha[:7]
-            commit_url = f"https://github.com/{repo}/commit/{sha}"
-            repo_url = f"https://github.com/{repo}"
-            subject = markdown_text(commit.get("message", "").splitlines()[0])
-            line = (
-                f"- **{date}** · [{repo}]({repo_url}) · "
-                f"[{subject} ({short_sha})]({commit_url})"
-            )
-            commits.append((created_at, sha, line, username))
+            if sha and commit.get("distinct", True):
+                commits.append(commit_entry(repo, sha, commit.get("message", ""), created_at))
+    return commits
 
-    commits.sort(key=lambda item: item[0], reverse=True)
-    return commits[:MAX_COMMITS]
+
+def commits_from_search(items: list[dict]) -> list[tuple[datetime, str, str]]:
+    commits = []
+    for item in items:
+        sha = item.get("sha", "")
+        repo = item.get("repository", {}).get("full_name", "")
+        commit = item.get("commit", {})
+        if not sha or not repo:
+            continue
+        author = commit.get("author") or {}
+        committer = commit.get("committer") or {}
+        created_at = author.get("date") or committer.get("date", "")
+        commits.append(commit_entry(repo, sha, commit.get("message", ""), created_at))
+    return commits
 
 
 def update_readme(lines: list[str]) -> None:
@@ -96,18 +131,30 @@ def main() -> int:
         print("GITHUB_REPOSITORY and GITHUB_TOKEN are required", file=sys.stderr)
         return 1
 
-    try:
-        events = fetch_public_events(username, token)
-    except (HTTPError, URLError, TimeoutError) as error:
-        print(f"Could not retrieve public GitHub events: {error}", file=sys.stderr)
+    commits = []
+    errors = []
+    for fetch, parse in (
+        (lambda: fetch_recent_public_commits(username, token), commits_from_search),
+        (lambda: fetch_public_events(username, token), lambda events: recent_commits(events, username)),
+    ):
+        try:
+            commits.extend(parse(fetch()))
+        except (HTTPError, URLError, TimeoutError, ValueError) as error:
+            errors.append(error)
+            print(f"Could not retrieve one source of public commits: {error}", file=sys.stderr)
+
+    if len(errors) == 2:
         return 1
 
-    commits = recent_commits(events, username)
-    lines = [item[2] for item in commits]
+    unique_commits = {}
+    for sort_time, sha, line in commits:
+        unique_commits.setdefault(sha, (sort_time, line))
+    ordered = sorted(unique_commits.values(), key=lambda item: item[0], reverse=True)
+    lines = [line for _, line in ordered[:MAX_COMMITS]]
     if not lines:
         lines = ["No recent public commits found."]
     update_readme(lines)
-    print(f"Updated README with {len(commits)} recent public commit(s).")
+    print(f"Updated README with {len(unique_commits)} recent public commit(s).")
     return 0
 
 
