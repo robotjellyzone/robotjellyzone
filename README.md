@@ -29,20 +29,9 @@ A project focused on analyzing sentiment in movie reviews. See the repository fo
 
 **:octocat: Github Stats :**
 ---
-<table>
-  <tr>
-    <td align="center" width="50%" bgcolor="#f4f0ff">
-      <h3>✨ Kavya's GitHub</h3>
-      <p>Data Science · Machine Learning · AI</p>
-      <a href="https://github.com/robotjellyzone"><img src="https://img.shields.io/github/followers/robotjellyzone?label=Followers&style=for-the-badge&color=7C3AED" alt="GitHub followers"></a><br><br>
-      <a href="https://github.com/robotjellyzone?tab=repositories"><img src="https://img.shields.io/github/repos/robotjellyzone?label=Public%20repositories&style=for-the-badge&color=2563EB" alt="Public repositories"></a><br><br>
-      <a href="https://github.com/robotjellyzone/Project-Sentiment-Analysis-Of-Movie-Reviews"><img src="https://img.shields.io/github/stars/robotjellyzone/Project-Sentiment-Analysis-Of-Movie-Reviews?label=Featured%20project%20stars&style=for-the-badge&color=F59E0B" alt="Featured project stars"></a>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=robotjellyzone&theme=solarized-light" alt="GitHub contribution streak">
-    </td>
-  </tr>
-</table>
+
+|[![Robotjelly's GitHub stats](https://github-stats-extended.vercel.app/api?username=robotjellyzone&count_private=true&show_icons=true&theme=solarized-light&include_all_commits=true&hide_title=true)](https://github.com/robotjellyzone)|![streak](https://github-readme-streak-stats.herokuapp.com/?user=robotjellyzone&theme=solarized-light)|
+|---------------------------------------|--------------------------------------------|
 
 [![WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=robotjelly&layout=compact&theme=highcontrast)](https://wakatime.com/@robotjelly)
 
