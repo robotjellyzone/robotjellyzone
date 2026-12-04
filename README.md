@@ -59,7 +59,7 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 📌 **Top Repositories :**
 ---
 
-[![Sentiment Analysis of Movie Reviews](https://socialify.git.ci/robotjellyzone/Project-Sentiment-Analysis-Of-Movie-Reviews/svg?description=1&language=1&name=1&owner=1&theme=Light)](https://github.com/robotjellyzone/Project-Sentiment-Analysis-Of-Movie-Reviews)
+![Github Stats](https://github-stats-extended.vercel.app/api/pin?username=robotjellyzone&repo=robotjellyzone/Project-Sentiment-Analysis-Of-Movie-Reviews&disable_animations=false&theme=ambient_gradient)
 
 ---
 
