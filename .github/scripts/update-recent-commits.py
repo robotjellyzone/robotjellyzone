@@ -14,7 +14,7 @@ from urllib.request import Request, urlopen
 README = Path("README.md")
 START = "<!--START_SECTION:commits-->"
 END = "<!--END_SECTION:commits-->"
-MAX_COMMITS = 10
+MAX_COMMITS = 5
 
 
 def github_get(url: str, token: str) -> dict | list:
