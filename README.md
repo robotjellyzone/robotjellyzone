@@ -91,3 +91,9 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 ---
 
 ✨ Thanks for visiting my profile! I’m always glad to connect with others who are curious about data, AI, and building technology with a positive impact.
+
+## Recent Public Commits
+
+<!--START_SECTION:commits-->
+No recent public commits found.
+<!--END_SECTION:commits-->
