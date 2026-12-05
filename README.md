@@ -21,11 +21,13 @@ I’m interested in the full journey from a real-world question to useful result
 - **Artificial intelligence** — exploring emerging methods and their responsible application
 - **Impact-oriented data science** — keeping the problem, people, and usefulness of the outcome in focus
 
+### Productivity Timeline
+
+[![Productivity Timeline](https://gitcard-studio.creativecode.com.co/api/timeline-matrix?username=robotjellyzone&theme=dracula&locale=en&preview=true)](https://gitcard-studio.creativecode.com.co/?user=robotjellyzone&theme=dracula)
+
 ## Featured project
 
-### [Sentiment Analysis of Movie Reviews](https://github.com/robotjellyzone/Project-Sentiment-Analysis-Of-Movie-Reviews)
-
-A project focused on analyzing sentiment in movie reviews. See the repository for the project code and implementation details.
+[![Featured Repository](https://gitcard-studio.creativecode.com.co/api/repo?username=robotjellyzone&theme=dracula&locale=en&preview=true&repo=Project-Sentiment-Analysis-Of-Movie-Reviews)](https://gitcard-studio.creativecode.com.co/?user=robotjellyzone&theme=dracula)
 
 **:octocat: Github Stats :**
 ---
@@ -33,11 +35,14 @@ A project focused on analyzing sentiment in movie reviews. See the repository fo
 |[![Robotjelly's GitHub stats](https://github-stats-extended.vercel.app/api?username=robotjellyzone&count_private=true&show_icons=true&theme=solarized-light&include_all_commits=true&hide_title=true)](https://github.com/robotjellyzone)|![streak](https://github-readme-streak-stats.herokuapp.com/?user=robotjellyzone&theme=solarized-light)|
 |---------------------------------------|--------------------------------------------|
 
-[![WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=robotjelly&layout=compact&theme=highcontrast)](https://wakatime.com/@robotjelly)
+|[![WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=robotjelly&layout=compact&theme=highcontrast)](https://wakatime.com/@robotjelly)|[![Developer Rank](https://gitcard-studio.creativecode.com.co/api/rank?username=robotjellyzone&theme=dracula&locale=en&preview=true)](https://gitcard-studio.creativecode.com.co/?username=robotjellyzone&theme=dracula)|
+|---------------------------------------|--------------------------------------------|
 
 ## Technologies and areas of expertise
 
 ![language](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=darkgreen) ![language](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white) ![language](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white) ![language](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![language](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=Keras&logoColor=white) ![language](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white) ![language](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white) ![language](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white) ![language](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white)
+
+<!--[![Ecosystem Tech Stack](https://gitcard-studio.creativecode.com.co/api/tech-stack?username=robotjellyzone&theme=dracula&locale=en&preview=true)](https://gitcard-studio.creativecode.com.co/?user=robotjellyzone&theme=dracula)-->
 
 ## **📈 Github Activity :**
 
@@ -54,13 +59,22 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 
 ---
 
+**:octocat: Github Trophies :**
+---
+[![Github Trophies](https://gitcard-studio.creativecode.com.co/api/trophies?username=robotjellyzone&theme=dracula&locale=en&preview=true)](https://gitcard-studio.creativecode.com.co/?username=robotjellyzone&theme=dracula)
+
+---
+
+**:octocat: Github Additional Stats:**
+---
+
 [![Robotjelly's Additional GitHub stats](https://github-stats-extended.vercel.app/api?username=robotjellyzone&custom_title=Additional%20Stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=swift)](https://github.com/robotjellyzone)
 
 ---
 📌 **Top Repositories :**
 ---
 
-![Github Stats](https://github-stats-extended.vercel.app/api/pin?username=robotjellyzone&repo=robotjellyzone/Project-Sentiment-Analysis-Of-Movie-Reviews&disable_animations=false&theme=ambient_gradient)
+[![Project Views](https://gitcard-studio.creativecode.com.co/api/repo-views?username=robotjellyzone&theme=dracula&locale=en&preview=true&repo=Project-Sentiment-Analysis-Of-Movie-Reviews)](https://gitcard-studio.creativecode.com.co/?user=robotjellyzone&theme=dracula)
 
 ---
 
@@ -73,10 +87,17 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 <!--END_SECTION:activity-->
 
 ---
-## **Contribution activity :**
+## **:octocat: Contribution activity :**
 ---
 
 [![robotjellyzone's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=robotjellyzone&theme=dracula&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+---
+**:octocat: Commit Activity Stats:**
+---
+[![Commit Activity Matrix](https://gitcard-studio.creativecode.com.co/api/commit-activity?username=robotjellyzone&theme=dracula&locale=en&preview=true&repo=Project-Sentiment-Analysis-Of-Movie-Reviews)](https://gitcard-studio.creativecode.com.co/?user=robotjellyzone&theme=dracula)
+
+---
 
 **📝Blogs :**
 ---
