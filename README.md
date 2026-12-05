@@ -20,10 +20,13 @@ I’m interested in the full journey from a real-world question to useful result
 - **Natural language processing** — including sentiment analysis and text-focused applications
 - **Artificial intelligence** — exploring emerging methods and their responsible application
 - **Impact-oriented data science** — keeping the problem, people, and usefulness of the outcome in focus
+---
 
 ### Productivity Timeline
+---
 
-[![Productivity Timeline](https://gitcard-studio.creativecode.com.co/api/timeline-matrix?username=robotjellyzone&theme=dracula&locale=en&preview=true)](https://gitcard-studio.creativecode.com.co/?user=robotjellyzone&theme=dracula)
+![Productive Time](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=robotjellyzone&theme=dracula&timeZone=Asia/Kolkata)
+<!--[![Productivity Timeline](https://gitcard-studio.creativecode.com.co/api/timeline-matrix?username=robotjellyzone&theme=dracula&locale=en&preview=true)](https://gitcard-studio.creativecode.com.co/?user=robotjellyzone&theme=dracula)-->
 
 ## Featured project
 
