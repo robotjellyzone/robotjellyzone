@@ -15,16 +15,26 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+      
       - uses: jamesgeorge007/github-activity-readme@master
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           MAX_LINES: 3
+          
       - name: Update recent public commits
         run: python .github/scripts/update-recent-commits.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
+
+      - name: Update recent blog activity
+        run: python .github/scripts/update-blog-activity.py
+        env:
+          MEDIUM_FEED: ${{ vars.MEDIUM_FEED }}
+          DEVTO_FEED: ${{ vars.DEVTO_FEED }}
+          SUBSTACK_FEED: ${{ vars.SUBSTACK_FEED }}
+          
       - name: Commit and push README updates
         run: |
           if ! git diff --quiet -- README.md; then
