@@ -14,14 +14,8 @@ jobs:
     name: Add recent activity in README
 
     steps:
-      - uses: actions/checkout@v4
-      
-      - uses: jamesgeorge007/github-activity-readme@master
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          MAX_LINES: 3
-          
+      - name: Checkout repository
+        uses: actions/checkout@v5
       - name: Update recent public commits
         run: python .github/scripts/update-recent-commits.py
         env:
