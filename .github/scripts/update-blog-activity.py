@@ -370,6 +370,7 @@ def fetch_devto():
 # Generate individual blog cards
 # --------------------------------------------------
 
+
 def create_card(article):
 
     title = html.escape(article["title"])
@@ -377,26 +378,24 @@ def create_card(article):
     platform = html.escape(article["platform"])
 
     date = article["date"].strftime("%b %d, %Y")
-
     image = article["image"]
 
+    # Fixed-size thumbnail for consistent cards
     if image:
-
         thumbnail = (
             f'<a href="{link}">'
             f'<img src="{html.escape(image, quote=True)}" '
-            f'alt="{title}" width="100%" />'
+            f'alt="{title}" '
+            f'width="300" height="140" '
+            f'style="width:300px; height:140px; object-fit:cover;" />'
             f'</a>'
         )
-
     else:
-
-        # Visible fallback if the source has no thumbnail
         thumbnail = (
             '<a href="' + link + '">'
-            '<img src="https://placehold.co/600x240/161b22/58a6ff'
+            '<img src="https://placehold.co/600x280/161b22/58a6ff'
             '?text=Blog+Article" '
-            'alt="Blog article preview" width="100%" />'
+            'width="300" height="140" alt="Blog preview" />'
             '</a>'
         )
 
@@ -409,6 +408,7 @@ def create_card(article):
   <sub>📝 {platform} &nbsp;·&nbsp; 📅 {date}</sub>
 </td>
 """.strip()
+
 
 
 # --------------------------------------------------
