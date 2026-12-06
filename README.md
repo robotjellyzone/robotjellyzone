@@ -90,6 +90,11 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 <!--END_SECTION:activity-->
 
 ---
+
+<!-- BLOG-ACTIVITY:START -->
+<!-- BLOG-ACTIVITY:END -->
+
+---
 ## **:octocat: Contribution activity :**
 ---
 
