@@ -30,29 +30,56 @@ def get_text(element, names):
     return ""
 
 
+
 def get_image(item, description, base_url):
-    # RSS media:thumbnail / media:content
+    # 1. Check common RSS image attributes
     for child in item.iter():
         tag = child.tag.split("}")[-1].lower()
 
         if tag in ("thumbnail", "content", "enclosure"):
             url = child.attrib.get("url", "")
-            if url and re.match(r"^https?://", url):
+
+            if url.startswith(("https://", "http://")):
                 return url
 
-    # Images embedded in article descriptions
-    match = re.search(
-        r'<img[^>]+src=["\']([^"\']+)["\']',
-        description,
-        re.IGNORECASE
-    )
+    # 2. Check DEV.to cover_image and other image fields
+    image_fields = {
+        "cover_image",
+        "social_image",
+        "og_image",
+        "image"
+    }
 
-    if match:
-        image_url = urljoin(base_url, html.unescape(match.group(1)))
-        if image_url.startswith(("https://", "http://")):
-            return image_url
+    for child in item.iter():
+        tag = child.tag.split("}")[-1].lower()
+
+        if tag in image_fields and child.text:
+            url = child.text.strip()
+
+            if url.startswith(("https://", "http://")):
+                return url
+
+    # 3. Extract image from HTML description/content
+    patterns = [
+        r'<img[^>]+src=["\']([^"\']+)["\']',
+        r'<img[^>]+srcset=["\']([^"\']+)["\']'
+    ]
+
+    for pattern in patterns:
+        match = re.search(pattern, description, re.IGNORECASE)
+
+        if match:
+            image_url = html.unescape(
+                match.group(1).split(",")[0].split(" ")[0]
+            )
+
+            image_url = urljoin(base_url, image_url)
+
+            if image_url.startswith(("https://", "http://")):
+                return image_url
 
     return ""
+
 
 
 def parse_date(value):
@@ -162,7 +189,9 @@ def create_card(article):
             f'</a>'
         )
     else:
-        thumbnail = ""
+        thumbnail = (
+        '<p><sub>📰 Article preview</sub></p>'
+    )
 
     return f"""
 <td width="50%" valign="top">
