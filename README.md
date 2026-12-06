@@ -102,7 +102,7 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://dev.to/robotjellyzone/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-1242"><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--lr_IW0EY--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://miro.medium.com/max/1400/1%2AEKcUzMMBJh9P38tpy8bR7w.png" alt="Getting Started With Basics Of Git Commands And How To Start Contributing.…" width="100%" /></a>
+  <a href="https://dev.to/robotjellyzone/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-1242"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fi%2Foft4ecu6xjd9koe77ngk.png" alt="Getting Started With Basics Of Git Commands And How To Start Contributing.…" width="100%" /></a>
   <br/>
   <strong><a href="https://dev.to/robotjellyzone/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-1242">Getting Started With Basics Of Git Commands And How To Start Contributing.…</a></strong>
   <br/><br/>
@@ -166,9 +166,9 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 ## Recent Public Commits
 
 <!--START_SECTION:commits-->
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Add DEVTO\_USERNAME to recent activity workflow (008eca8)](https://github.com/robotjellyzone/robotjellyzone/commit/008eca8c129785ea7bd00a344a73069ab6e523cc)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Enhance blog activity script with new features (df414a1)](https://github.com/robotjellyzone/robotjellyzone/commit/df414a1a52367b1cde203b5e5343f132de87e754)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update update-blog-activity.py (33857d2)](https://github.com/robotjellyzone/robotjellyzone/commit/33857d287e091ed0c912e5d3740d2725936dad44)
 - **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update README to reflect contribution activity (a18f4f2)](https://github.com/robotjellyzone/robotjellyzone/commit/a18f4f213f213656b9074722dd1cd8b729f5f365)
 - **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Refactor blog activity card generation (3d686af)](https://github.com/robotjellyzone/robotjellyzone/commit/3d686af45fd909ba2aa41418de1056b74ba4d090)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update README with blog activity and contribution section (715079a)](https://github.com/robotjellyzone/robotjellyzone/commit/715079ae96a30168bea71d62353d232e8d246511)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Enhance recent activity workflow with blog updates (81159d4)](https://github.com/robotjellyzone/robotjellyzone/commit/81159d49d2e688f26e9cfdf1492268452cd67619)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Add script to update blog activity in README (9a62421)](https://github.com/robotjellyzone/robotjellyzone/commit/9a6242186a668f39550feaf642de5e85a5866cad)
 <!--END_SECTION:commits-->
