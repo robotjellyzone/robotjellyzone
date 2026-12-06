@@ -2,12 +2,15 @@
 import os
 import re
 import html
+import json
 import urllib.request
+import urllib.parse
 import xml.etree.ElementTree as ET
 
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
+from html.parser import HTMLParser
 
 
 FEEDS = [
@@ -22,17 +25,88 @@ END = "<!-- BLOG-ACTIVITY:END -->"
 MAX_ARTICLES = 5
 
 
+# --------------------------------------------------
+# HTML metadata parser for article thumbnails
+# --------------------------------------------------
+
+class ImageMetaParser(HTMLParser):
+
+    def __init__(self):
+        super().__init__()
+        self.image = ""
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "meta":
+            return
+
+        attrs = dict(attrs)
+
+        property_name = (
+            attrs.get("property", "")
+            or attrs.get("name", "")
+        ).lower()
+
+        if property_name in (
+            "og:image",
+            "og:image:url",
+            "twitter:image",
+            "twitter:image:src"
+        ):
+            content = attrs.get("content", "")
+
+            if content.startswith(("https://", "http://")):
+                self.image = content
+
+
+# --------------------------------------------------
+# Common helpers
+# --------------------------------------------------
+
 def get_text(element, names):
     for child in element.iter():
         tag = child.tag.split("}")[-1].lower()
+
         if tag in names and child.text:
             return child.text.strip()
+
     return ""
 
 
+def parse_date(value):
+    if not value:
+        return datetime.min.replace(tzinfo=timezone.utc)
+
+    try:
+        result = parsedate_to_datetime(value)
+
+        if result.tzinfo is None:
+            result = result.replace(tzinfo=timezone.utc)
+
+        return result.astimezone(timezone.utc)
+
+    except (ValueError, TypeError):
+        pass
+
+    try:
+        result = datetime.fromisoformat(
+            value.replace("Z", "+00:00")
+        )
+
+        if result.tzinfo is None:
+            result = result.replace(tzinfo=timezone.utc)
+
+        return result.astimezone(timezone.utc)
+
+    except (ValueError, TypeError):
+        return datetime.min.replace(tzinfo=timezone.utc)
+
+
+# --------------------------------------------------
+# Extract image from RSS (Medium / Substack)
+# --------------------------------------------------
 
 def get_image(item, description, base_url):
-    # 1. Check common RSS image attributes
+
     for child in item.iter():
         tag = child.tag.split("}")[-1].lower()
 
@@ -42,7 +116,6 @@ def get_image(item, description, base_url):
             if url.startswith(("https://", "http://")):
                 return url
 
-    # 2. Check DEV.to cover_image and other image fields
     image_fields = {
         "cover_image",
         "social_image",
@@ -59,7 +132,6 @@ def get_image(item, description, base_url):
             if url.startswith(("https://", "http://")):
                 return url
 
-    # 3. Extract image from HTML description/content
     patterns = [
         r'<img[^>]+src=["\']([^"\']+)["\']',
         r'<img[^>]+srcset=["\']([^"\']+)["\']'
@@ -81,29 +153,42 @@ def get_image(item, description, base_url):
     return ""
 
 
+# --------------------------------------------------
+# Fetch Open Graph image from article page
+# --------------------------------------------------
 
-def parse_date(value):
-    if not value:
-        return datetime.min.replace(tzinfo=timezone.utc)
+def get_page_image(article_url):
 
-    try:
-        result = parsedate_to_datetime(value)
-        if result.tzinfo is None:
-            result = result.replace(tzinfo=timezone.utc)
-        return result.astimezone(timezone.utc)
-    except (ValueError, TypeError):
-        pass
+    if not article_url:
+        return ""
 
     try:
-        result = datetime.fromisoformat(value.replace("Z", "+00:00"))
-        if result.tzinfo is None:
-            result = result.replace(tzinfo=timezone.utc)
-        return result.astimezone(timezone.utc)
-    except (ValueError, TypeError):
-        return datetime.min.replace(tzinfo=timezone.utc)
+        request = urllib.request.Request(
+            article_url,
+            headers={
+                "User-Agent": "Mozilla/5.0 (compatible; BlogActivityBot/1.0)"
+            }
+        )
 
+        with urllib.request.urlopen(request, timeout=15) as response:
+            page = response.read().decode("utf-8", errors="ignore")
+
+        parser = ImageMetaParser()
+        parser.feed(page)
+
+        return parser.image
+
+    except Exception as error:
+        print(f"Could not extract page image: {error}")
+        return ""
+
+
+# --------------------------------------------------
+# Fetch Medium and Substack RSS
+# --------------------------------------------------
 
 def fetch_feed(platform, feed_url, color):
+
     articles = []
 
     if not feed_url:
@@ -111,7 +196,9 @@ def fetch_feed(platform, feed_url, color):
 
     request = urllib.request.Request(
         feed_url,
-        headers={"User-Agent": "GitHub-Blog-Activity/1.0"}
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; BlogActivityBot/1.0)"
+        }
     )
 
     try:
@@ -119,6 +206,7 @@ def fetch_feed(platform, feed_url, color):
             root = ET.fromstring(response.read())
 
         for item in root.iter():
+
             tag = item.tag.split("}")[-1].lower()
 
             if tag not in ("item", "entry"):
@@ -128,12 +216,15 @@ def fetch_feed(platform, feed_url, color):
             link = ""
 
             for child in item:
+
                 child_tag = child.tag.split("}")[-1].lower()
 
                 if child_tag == "link":
+
                     link = child.attrib.get("href", "") or (
                         child.text.strip() if child.text else ""
                     )
+
                     if link:
                         break
 
@@ -141,11 +232,13 @@ def fetch_feed(platform, feed_url, color):
                 continue
 
             description = get_text(
-                item, {"encoded", "description", "summary", "content"}
+                item,
+                {"encoded", "description", "summary", "content"}
             )
 
             published = get_text(
-                item, {"pubdate", "published", "updated", "date"}
+                item,
+                {"pubdate", "published", "updated", "date"}
             )
 
             published_date = parse_date(published)
@@ -166,32 +259,146 @@ def fetch_feed(platform, feed_url, color):
                 "image": image,
             })
 
+        print(f"{platform}: fetched {len(articles)} articles")
+
     except Exception as error:
         print(f"Could not fetch {platform}: {error}")
 
     return articles
 
 
+# --------------------------------------------------
+# Fetch DEV.to using its public API
+# --------------------------------------------------
+
+def fetch_devto():
+
+    articles = []
+
+    username = os.getenv("DEVTO_USERNAME", "").strip()
+
+    # Automatically extract username from RSS URL if not provided
+    if not username:
+
+        feed_url = os.getenv("DEVTO_FEED", "")
+        path = urlparse(feed_url).path.strip("/")
+        parts = path.split("/")
+
+        if len(parts) >= 2 and parts[0] == "feed":
+            username = parts[1]
+
+    if not username:
+        print("DEV.to username not configured.")
+        return articles
+
+    params = urllib.parse.urlencode({
+        "username": username,
+        "per_page": 30
+    })
+
+    api_url = f"https://dev.to/api/articles?{params}"
+
+    request = urllib.request.Request(
+        api_url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; BlogActivityBot/1.0)",
+            "Accept": "application/json"
+        }
+    )
+
+    try:
+
+        with urllib.request.urlopen(request, timeout=20) as response:
+            data = json.loads(
+                response.read().decode("utf-8")
+            )
+
+        for item in data:
+
+            title = item.get("title", "Untitled article")
+            link = item.get("url", "")
+
+            if not link:
+                continue
+
+            published = (
+                item.get("published_at")
+                or item.get("published_timestamp")
+            )
+
+            published_date = parse_date(published)
+
+            if published_date == datetime.min.replace(
+                tzinfo=timezone.utc
+            ):
+                continue
+
+            # DEV.to exposes cover images through its API
+            image = (
+                item.get("cover_image")
+                or item.get("social_image")
+                or ""
+            )
+
+            # If API has no cover image, inspect article metadata
+            if not image:
+                image = get_page_image(link)
+
+            articles.append({
+                "title": title,
+                "link": link,
+                "platform": "DEV.to",
+                "color": "#0a0a0a",
+                "date": published_date,
+                "image": image,
+            })
+
+            print(
+                f"DEV.to article: {title} | "
+                f"Image: {'Found' if image else 'Not found'}"
+            )
+
+        print(f"DEV.to: fetched {len(articles)} articles")
+
+    except Exception as error:
+        print(f"DEV.to API error: {error}")
+
+    return articles
+
+
+# --------------------------------------------------
+# Generate individual blog cards
+# --------------------------------------------------
 
 def create_card(article):
+
     title = html.escape(article["title"])
     link = html.escape(article["link"], quote=True)
     platform = html.escape(article["platform"])
+
     date = article["date"].strftime("%b %d, %Y")
 
     image = article["image"]
 
     if image:
+
         thumbnail = (
             f'<a href="{link}">'
             f'<img src="{html.escape(image, quote=True)}" '
             f'alt="{title}" width="100%" />'
             f'</a>'
         )
+
     else:
+
+        # Visible fallback if the source has no thumbnail
         thumbnail = (
-        '<p><sub>📰 Article preview</sub></p>'
-    )
+            '<a href="' + link + '">'
+            '<img src="https://placehold.co/600x240/161b22/58a6ff'
+            '?text=Blog+Article" '
+            'alt="Blog article preview" width="100%" />'
+            '</a>'
+        )
 
     return f"""
 <td width="50%" valign="top">
@@ -204,12 +411,16 @@ def create_card(article):
 """.strip()
 
 
-
+# --------------------------------------------------
+# Generate README section
+# --------------------------------------------------
 
 def generate_readme(articles):
+
     rows = []
 
     for i in range(0, len(articles), 2):
+
         first = create_card(articles[i])
 
         if i + 1 < len(articles):
@@ -217,14 +428,18 @@ def generate_readme(articles):
         else:
             second = '<td width="50%"></td>'
 
-        rows.append(f"<tr>\n{first}\n{second}\n</tr>")
+        rows.append(
+            f"<tr>\n{first}\n{second}\n</tr>"
+        )
 
     if rows:
+
         content = (
             '<table>\n'
             + '\n'.join(rows)
             + '\n</table>'
         )
+
     else:
         content = "_No recent blog posts found._"
 
@@ -243,17 +458,34 @@ def generate_readme(articles):
 """.strip()
 
 
+# --------------------------------------------------
+# Update README
+# --------------------------------------------------
 
 def update_readme():
+
     articles = []
 
+    # Fetch Medium and Substack from RSS
     for platform, url, color in FEEDS:
-        articles.extend(fetch_feed(platform, url, color))
 
-    # Sort globally by publication datetime, newest first
-    articles.sort(key=lambda item: item["date"], reverse=True)
+        if platform == "DEV.to":
+            continue
 
-    # Keep only the five most recent publications
+        articles.extend(
+            fetch_feed(platform, url, color)
+        )
+
+    # Fetch DEV.to through API
+    articles.extend(fetch_devto())
+
+    # Sort all platforms by publication datetime
+    articles.sort(
+        key=lambda item: item["date"],
+        reverse=True
+    )
+
+    # Keep only the five newest articles globally
     articles = articles[:MAX_ARTICLES]
 
     with open(README, "r", encoding="utf-8") as file:
@@ -267,14 +499,27 @@ def update_readme():
     )
 
     if pattern.search(readme):
-        readme = pattern.sub(lambda _: section, readme)
+
+        readme = pattern.sub(
+            lambda _: section,
+            readme
+        )
+
     else:
-        readme = readme.rstrip() + "\n\n" + section + "\n"
+
+        readme = (
+            readme.rstrip()
+            + "\n\n"
+            + section
+            + "\n"
+        )
 
     with open(README, "w", encoding="utf-8") as file:
         file.write(readme)
 
-    print(f"Updated README with {len(articles)} recent blog posts.")
+    print(
+        f"Updated README with {len(articles)} recent blog posts."
+    )
 
 
 if __name__ == "__main__":
