@@ -92,6 +92,42 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 ---
 
 <!-- BLOG-ACTIVITY:START -->
+
+## ✍️ Latest Writing & Articles
+
+<p align="center">
+  <sub>Latest publications from Medium, DEV.to & Substack</sub>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://dev.to/robotjellyzone/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-1242"><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--lr_IW0EY--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://miro.medium.com/max/1400/1%2AEKcUzMMBJh9P38tpy8bR7w.png" alt="Getting Started With Basics Of Git Commands And How To Start Contributing.…" width="100%" /></a>
+  <br/>
+  <strong><a href="https://dev.to/robotjellyzone/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-1242">Getting Started With Basics Of Git Commands And How To Start Contributing.…</a></strong>
+  <br/><br/>
+  <sub>📝 DEV.to &nbsp;·&nbsp; 📅 May 05, 2020</sub>
+</td>
+<td width="50%" valign="top">
+  <a href="https://medium.com/anitab-org-open-source/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-c7d82955c8ae?source=rss-7b4707b0e752------2"><img src="https://cdn-images-1.medium.com/max/1024/1*EKcUzMMBJh9P38tpy8bR7w.png" alt="Getting Started With Basics Of Git Commands And How To Start Contributing.…" width="100%" /></a>
+  <br/>
+  <strong><a href="https://medium.com/anitab-org-open-source/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-c7d82955c8ae?source=rss-7b4707b0e752------2">Getting Started With Basics Of Git Commands And How To Start Contributing.…</a></strong>
+  <br/><br/>
+  <sub>📝 Medium &nbsp;·&nbsp; 📅 May 03, 2020</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://medium.com/@robotjelly.zone/my-first-step-into-the-world-of-open-source-contributions-gssoc19-f6be76efe691?source=rss-7b4707b0e752------2"><img src="https://cdn-images-1.medium.com/max/500/0*5aPPVvHr2OEp-M_Y.png" alt="My First Step Into The World Of Open Source Contributions — GSSOC’19" width="100%" /></a>
+  <br/>
+  <strong><a href="https://medium.com/@robotjelly.zone/my-first-step-into-the-world-of-open-source-contributions-gssoc19-f6be76efe691?source=rss-7b4707b0e752------2">My First Step Into The World Of Open Source Contributions — GSSOC’19</a></strong>
+  <br/><br/>
+  <sub>📝 Medium &nbsp;·&nbsp; 📅 Jun 04, 2019</sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
 <!-- BLOG-ACTIVITY:END -->
 
 ---
@@ -130,9 +166,9 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 ## Recent Public Commits
 
 <!--START_SECTION:commits-->
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update README to reflect contribution activity (a18f4f2)](https://github.com/robotjellyzone/robotjellyzone/commit/a18f4f213f213656b9074722dd1cd8b729f5f365)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Refactor blog activity card generation (3d686af)](https://github.com/robotjellyzone/robotjellyzone/commit/3d686af45fd909ba2aa41418de1056b74ba4d090)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update README with blog activity and contribution section (715079a)](https://github.com/robotjellyzone/robotjellyzone/commit/715079ae96a30168bea71d62353d232e8d246511)
 - **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Enhance recent activity workflow with blog updates (81159d4)](https://github.com/robotjellyzone/robotjellyzone/commit/81159d49d2e688f26e9cfdf1492268452cd67619)
 - **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Add script to update blog activity in README (9a62421)](https://github.com/robotjellyzone/robotjellyzone/commit/9a6242186a668f39550feaf642de5e85a5866cad)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Change GitHub Actions bot email for README updates (0119db8)](https://github.com/robotjellyzone/robotjellyzone/commit/0119db8fd779bc87f2f29a4e0a3d2c75aa841a25)
-- **2026-12-05** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update productivity timeline in README (072c89c)](https://github.com/robotjellyzone/robotjellyzone/commit/072c89cb88147af200349d44d24886a463c4e40a)
-- **2026-12-05** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Revise README with project highlights and stats (7fc9456)](https://github.com/robotjellyzone/robotjellyzone/commit/7fc9456cf0272941e193a27062976b7ffae72d24)
 <!--END_SECTION:commits-->
