@@ -145,55 +145,40 @@ def fetch_feed(platform, feed_url, color):
     return articles
 
 
+
 def create_card(article):
     title = html.escape(article["title"])
     link = html.escape(article["link"], quote=True)
     platform = html.escape(article["platform"])
-    color = article["color"]
-
     date = article["date"].strftime("%b %d, %Y")
-    date_iso = article["date"].strftime("%Y-%m-%d")
 
-    if article["image"]:
-        thumbnail = f"""
-        <img src="{html.escape(article['image'], quote=True)}"
-             width="100%" height="150"
-             style="object-fit:cover;border-radius:8px;"
-             alt="{title}" />
-        """
+    image = article["image"]
+
+    if image:
+        thumbnail = (
+            f'<a href="{link}">'
+            f'<img src="{html.escape(image, quote=True)}" '
+            f'alt="{title}" width="100%" />'
+            f'</a>'
+        )
     else:
-        thumbnail = """
-        <div style="height:150px;background:#161b22;
-                    border-radius:8px;"></div>
-        """
+        thumbnail = ""
 
     return f"""
-    <td width="50%" valign="top" style="padding:10px;">
-      <a href="{link}" style="text-decoration:none;">
-        {thumbnail}
-      </a>
-      <p>
-        <a href="{link}" style="text-decoration:none;">
-          <strong>{title}</strong>
-        </a>
-      </p>
-      <p>
-        <a href="{link}" style="text-decoration:none;">
-          <span style="background:{color};color:#fff;
-                       padding:4px 9px;border-radius:12px;
-                       font-size:11px;">
-            {platform}
-          </span>
-        </a>
-        &nbsp;
-        <sub>{date}</sub>
-      </p>
-    </td>
-    """
+<td width="50%" valign="top">
+  {thumbnail}
+  <br/>
+  <strong><a href="{link}">{title}</a></strong>
+  <br/><br/>
+  <sub>📝 {platform} &nbsp;·&nbsp; 📅 {date}</sub>
+</td>
+""".strip()
+
+
 
 
 def generate_readme(articles):
-    cards = []
+    rows = []
 
     for i in range(0, len(articles), 2):
         first = create_card(articles[i])
@@ -203,27 +188,31 @@ def generate_readme(articles):
         else:
             second = '<td width="50%"></td>'
 
-        cards.append(f"<tr>{first}{second}</tr>")
+        rows.append(f"<tr>\n{first}\n{second}\n</tr>")
 
-    if not cards:
-        content = "_No recent blog posts found._"
-    else:
+    if rows:
         content = (
-            '<table width="100%" border="0">'
-            + "".join(cards)
-            + "</table>"
+            '<table>\n'
+            + '\n'.join(rows)
+            + '\n</table>'
         )
+    else:
+        content = "_No recent blog posts found._"
 
     return f"""
 {START}
+
 ## ✍️ Latest Writing & Articles
 
-<sub>Recent publications across Medium, DEV.to and Substack</sub>
+<p align="center">
+  <sub>Latest publications from Medium, DEV.to & Substack</sub>
+</p>
 
 {content}
 
 {END}
 """.strip()
+
 
 
 def update_readme():
