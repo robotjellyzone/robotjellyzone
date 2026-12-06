@@ -143,6 +143,16 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 [![Commit Activity Matrix](https://gitcard-studio.creativecode.com.co/api/commit-activity?username=robotjellyzone&theme=dracula&locale=en&preview=true&repo=Project-Sentiment-Analysis-Of-Movie-Reviews)](https://gitcard-studio.creativecode.com.co/?user=robotjellyzone&theme=dracula)
 
 ---
+## Recent Public Commits
+
+<!--START_SECTION:commits-->
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Add DEVTO\_USERNAME to recent activity workflow (008eca8)](https://github.com/robotjellyzone/robotjellyzone/commit/008eca8c129785ea7bd00a344a73069ab6e523cc)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Enhance blog activity script with new features (df414a1)](https://github.com/robotjellyzone/robotjellyzone/commit/df414a1a52367b1cde203b5e5343f132de87e754)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update update-blog-activity.py (33857d2)](https://github.com/robotjellyzone/robotjellyzone/commit/33857d287e091ed0c912e5d3740d2725936dad44)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update README to reflect contribution activity (a18f4f2)](https://github.com/robotjellyzone/robotjellyzone/commit/a18f4f213f213656b9074722dd1cd8b729f5f365)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Refactor blog activity card generation (3d686af)](https://github.com/robotjellyzone/robotjellyzone/commit/3d686af45fd909ba2aa41418de1056b74ba4d090)
+<!--END_SECTION:commits-->
+---
 
 **📝Blogs :**
 ---
@@ -162,13 +172,3 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 ---
 
 ✨ Thanks for visiting my profile! I’m always glad to connect with others who are curious about data, AI, and building technology with a positive impact.
-
-## Recent Public Commits
-
-<!--START_SECTION:commits-->
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Add DEVTO\_USERNAME to recent activity workflow (008eca8)](https://github.com/robotjellyzone/robotjellyzone/commit/008eca8c129785ea7bd00a344a73069ab6e523cc)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Enhance blog activity script with new features (df414a1)](https://github.com/robotjellyzone/robotjellyzone/commit/df414a1a52367b1cde203b5e5343f132de87e754)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update update-blog-activity.py (33857d2)](https://github.com/robotjellyzone/robotjellyzone/commit/33857d287e091ed0c912e5d3740d2725936dad44)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update README to reflect contribution activity (a18f4f2)](https://github.com/robotjellyzone/robotjellyzone/commit/a18f4f213f213656b9074722dd1cd8b729f5f365)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Refactor blog activity card generation (3d686af)](https://github.com/robotjellyzone/robotjellyzone/commit/3d686af45fd909ba2aa41418de1056b74ba4d090)
-<!--END_SECTION:commits-->
