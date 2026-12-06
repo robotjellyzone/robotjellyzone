@@ -146,11 +146,11 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 ## Recent Public Commits
 
 <!--START_SECTION:commits-->
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Add recent public commits section to README (974474e)](https://github.com/robotjellyzone/robotjellyzone/commit/974474ea2c27ba77ee82c20cf6011b585eaa18cd)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Add DEVTO\_USERNAME to recent activity workflow (008eca8)](https://github.com/robotjellyzone/robotjellyzone/commit/008eca8c129785ea7bd00a344a73069ab6e523cc)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Enhance blog activity script with new features (df414a1)](https://github.com/robotjellyzone/robotjellyzone/commit/df414a1a52367b1cde203b5e5343f132de87e754)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update update-blog-activity.py (33857d2)](https://github.com/robotjellyzone/robotjellyzone/commit/33857d287e091ed0c912e5d3740d2725936dad44)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update README to reflect contribution activity (a18f4f2)](https://github.com/robotjellyzone/robotjellyzone/commit/a18f4f213f213656b9074722dd1cd8b729f5f365)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Delete .github/workflows/recent-activity.yml (37ef371)](https://github.com/robotjellyzone/robotjellyzone/commit/37ef371be6841eb80bac5a36c939d68aa2dc915b)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Add workflow to update profile README with activity (1c67902)](https://github.com/robotjellyzone/robotjellyzone/commit/1c67902c8f0081e1ce99c7416171c56dfa0292fb)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Change cron schedule for recent activity workflow (c8e854d)](https://github.com/robotjellyzone/robotjellyzone/commit/c8e854dde8f7c9cde3fbbdfe2a4793742825a046)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update README with new badges (69c0a10)](https://github.com/robotjellyzone/robotjellyzone/commit/69c0a10eb5373c9285def88503af9c29e0cced65)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Fix thumbnail generation for blog cards (5bf1172)](https://github.com/robotjellyzone/robotjellyzone/commit/5bf11722c0c5bfed6351f0b756e0079db4583378)
 <!--END_SECTION:commits-->
 ---
 
