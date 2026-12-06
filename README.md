@@ -92,6 +92,93 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 ---
 
 <!-- BLOG-ACTIVITY:START -->
+## ✍️ Latest Writing & Articles
+
+<sub>Recent publications across Medium, DEV.to and Substack</sub>
+
+<table width="100%" border="0"><tr>
+    <td width="50%" valign="top" style="padding:10px;">
+      <a href="https://dev.to/robotjellyzone/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-1242" style="text-decoration:none;">
+        
+        <img src="https://res.cloudinary.com/practicaldev/image/fetch/s--lr_IW0EY--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://miro.medium.com/max/1400/1%2AEKcUzMMBJh9P38tpy8bR7w.png"
+             width="100%" height="150"
+             style="object-fit:cover;border-radius:8px;"
+             alt="Getting Started With Basics Of Git Commands And How To Start Contributing.…" />
+        
+      </a>
+      <p>
+        <a href="https://dev.to/robotjellyzone/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-1242" style="text-decoration:none;">
+          <strong>Getting Started With Basics Of Git Commands And How To Start Contributing.…</strong>
+        </a>
+      </p>
+      <p>
+        <a href="https://dev.to/robotjellyzone/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-1242" style="text-decoration:none;">
+          <span style="background:#0a0a0a;color:#fff;
+                       padding:4px 9px;border-radius:12px;
+                       font-size:11px;">
+            DEV.to
+          </span>
+        </a>
+        &nbsp;
+        <sub>May 05, 2020</sub>
+      </p>
+    </td>
+    
+    <td width="50%" valign="top" style="padding:10px;">
+      <a href="https://medium.com/anitab-org-open-source/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-c7d82955c8ae?source=rss-7b4707b0e752------2" style="text-decoration:none;">
+        
+        <img src="https://cdn-images-1.medium.com/max/1024/1*EKcUzMMBJh9P38tpy8bR7w.png"
+             width="100%" height="150"
+             style="object-fit:cover;border-radius:8px;"
+             alt="Getting Started With Basics Of Git Commands And How To Start Contributing.…" />
+        
+      </a>
+      <p>
+        <a href="https://medium.com/anitab-org-open-source/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-c7d82955c8ae?source=rss-7b4707b0e752------2" style="text-decoration:none;">
+          <strong>Getting Started With Basics Of Git Commands And How To Start Contributing.…</strong>
+        </a>
+      </p>
+      <p>
+        <a href="https://medium.com/anitab-org-open-source/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-c7d82955c8ae?source=rss-7b4707b0e752------2" style="text-decoration:none;">
+          <span style="background:#02b875;color:#fff;
+                       padding:4px 9px;border-radius:12px;
+                       font-size:11px;">
+            Medium
+          </span>
+        </a>
+        &nbsp;
+        <sub>May 03, 2020</sub>
+      </p>
+    </td>
+    </tr><tr>
+    <td width="50%" valign="top" style="padding:10px;">
+      <a href="https://medium.com/@robotjelly.zone/my-first-step-into-the-world-of-open-source-contributions-gssoc19-f6be76efe691?source=rss-7b4707b0e752------2" style="text-decoration:none;">
+        
+        <img src="https://cdn-images-1.medium.com/max/500/0*5aPPVvHr2OEp-M_Y.png"
+             width="100%" height="150"
+             style="object-fit:cover;border-radius:8px;"
+             alt="My First Step Into The World Of Open Source Contributions — GSSOC’19" />
+        
+      </a>
+      <p>
+        <a href="https://medium.com/@robotjelly.zone/my-first-step-into-the-world-of-open-source-contributions-gssoc19-f6be76efe691?source=rss-7b4707b0e752------2" style="text-decoration:none;">
+          <strong>My First Step Into The World Of Open Source Contributions — GSSOC’19</strong>
+        </a>
+      </p>
+      <p>
+        <a href="https://medium.com/@robotjelly.zone/my-first-step-into-the-world-of-open-source-contributions-gssoc19-f6be76efe691?source=rss-7b4707b0e752------2" style="text-decoration:none;">
+          <span style="background:#02b875;color:#fff;
+                       padding:4px 9px;border-radius:12px;
+                       font-size:11px;">
+            Medium
+          </span>
+        </a>
+        &nbsp;
+        <sub>Jun 04, 2019</sub>
+      </p>
+    </td>
+    <td width="50%"></td></tr></table>
+
 <!-- BLOG-ACTIVITY:END -->
 
 ---
@@ -129,9 +216,9 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 ## Recent Public Commits
 
 <!--START_SECTION:commits-->
-- **2026-12-04** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update GitHub activity graph and stats links (94c2e3b)](https://github.com/robotjellyzone/robotjellyzone/commit/94c2e3b1fce007b29d86b96f47985e70b205a167)
-- **2026-12-04** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update README.md (7a260fb)](https://github.com/robotjellyzone/robotjellyzone/commit/7a260fb5d3c2dd0b671b26d9610093eb8f087ac7)
-- **2026-12-04** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update GitHub stats section in README (6dc29f5)](https://github.com/robotjellyzone/robotjellyzone/commit/6dc29f5d243718f611ae30ecafceb7d859592914)
-- **2026-12-04** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Replace broken GitHub stats card with live GitHub profile block card (584e894)](https://github.com/robotjellyzone/robotjellyzone/commit/584e8949c096d6a49f44e0970e73eb74cfcb9911)
-- **2026-12-04** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Change MAX\_COMMITS from 10 to 5 (6633b3a)](https://github.com/robotjellyzone/robotjellyzone/commit/6633b3ac6d0d0e8b0fd741f32a0d8797c817c513)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Enhance recent activity workflow with blog updates (81159d4)](https://github.com/robotjellyzone/robotjellyzone/commit/81159d49d2e688f26e9cfdf1492268452cd67619)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Add script to update blog activity in README (9a62421)](https://github.com/robotjellyzone/robotjellyzone/commit/9a6242186a668f39550feaf642de5e85a5866cad)
+- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Change GitHub Actions bot email for README updates (0119db8)](https://github.com/robotjellyzone/robotjellyzone/commit/0119db8fd779bc87f2f29a4e0a3d2c75aa841a25)
+- **2026-12-05** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update productivity timeline in README (072c89c)](https://github.com/robotjellyzone/robotjellyzone/commit/072c89cb88147af200349d44d24886a463c4e40a)
+- **2026-12-05** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Revise README with project highlights and stats (7fc9456)](https://github.com/robotjellyzone/robotjellyzone/commit/7fc9456cf0272941e193a27062976b7ffae72d24)
 <!--END_SECTION:commits-->
