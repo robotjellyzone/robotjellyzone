@@ -33,6 +33,7 @@ jobs:
         env:
           MEDIUM_FEED: ${{ vars.MEDIUM_FEED }}
           DEVTO_FEED: ${{ vars.DEVTO_FEED }}
+          DEVTO_USERNAME: ${{ vars.DEVTO_USERNAME }}
           SUBSTACK_FEED: ${{ vars.SUBSTACK_FEED }}
           
       - name: Commit and push README updates
