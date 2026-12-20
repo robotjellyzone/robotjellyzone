@@ -108,6 +108,22 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
   <br/><br/>
   <sub>📝 DEV.to &nbsp;·&nbsp; 📅 May 05, 2020</sub>
 </td>
+<td width="50%" valign="top">
+  <a href="https://medium.com/anitab-org-open-source/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-c7d82955c8ae?source=rss-7b4707b0e752------2"><img src="https://cdn-images-1.medium.com/max/1024/1*EKcUzMMBJh9P38tpy8bR7w.png" alt="Getting Started With Basics Of Git Commands And How To Start Contributing.…" width="300" height="140" style="width:300px; height:140px; object-fit:cover;" /></a>
+  <br/>
+  <strong><a href="https://medium.com/anitab-org-open-source/getting-started-with-basics-of-git-commands-and-how-to-start-contributing-c7d82955c8ae?source=rss-7b4707b0e752------2">Getting Started With Basics Of Git Commands And How To Start Contributing.…</a></strong>
+  <br/><br/>
+  <sub>📝 Medium &nbsp;·&nbsp; 📅 May 03, 2020</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://medium.com/@robotjelly.zone/my-first-step-into-the-world-of-open-source-contributions-gssoc19-f6be76efe691?source=rss-7b4707b0e752------2"><img src="https://cdn-images-1.medium.com/max/500/0*5aPPVvHr2OEp-M_Y.png" alt="My First Step Into The World Of Open Source Contributions — GSSOC’19" width="300" height="140" style="width:300px; height:140px; object-fit:cover;" /></a>
+  <br/>
+  <strong><a href="https://medium.com/@robotjelly.zone/my-first-step-into-the-world-of-open-source-contributions-gssoc19-f6be76efe691?source=rss-7b4707b0e752------2">My First Step Into The World Of Open Source Contributions — GSSOC’19</a></strong>
+  <br/><br/>
+  <sub>📝 Medium &nbsp;·&nbsp; 📅 Jun 04, 2019</sub>
+</td>
 <td width="50%"></td>
 </tr>
 </table>
