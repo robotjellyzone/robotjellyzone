@@ -146,11 +146,11 @@ The profile cards below use GitHub profile summary cards, providing a compact vi
 ## Recent Public Commits
 
 <!--START_SECTION:commits-->
+- **2026-12-25** · [robotjellyzone/Gender_Gap_In_College_Degrees](https://github.com/robotjellyzone/Gender_Gap_In_College_Degrees) · [typo in readme (c19f1f2)](https://github.com/robotjellyzone/Gender_Gap_In_College_Degrees/commit/c19f1f221d7e42e37d2f112ea425876e288cd03d)
+- **2026-12-25** · [robotjellyzone/Gender_Gap_In_College_Degrees](https://github.com/robotjellyzone/Gender_Gap_In_College_Degrees) · [deployed on streamlit community (18f46f9)](https://github.com/robotjellyzone/Gender_Gap_In_College_Degrees/commit/18f46f993f77e5ad9a86d4e026cc4c336f630fc3)
+- **2026-12-25** · [robotjellyzone/Gender_Gap_In_College_Degrees](https://github.com/robotjellyzone/Gender_Gap_In_College_Degrees) · [created streamlit for better visualisation of analysis (389f44d)](https://github.com/robotjellyzone/Gender_Gap_In_College_Degrees/commit/389f44d93a64a3bae1af2364af6ca8be18208125)
 - **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update update\_profile\_readme.yml (35f9196)](https://github.com/robotjellyzone/robotjellyzone/commit/35f91967f6e23ca4cac01e117f5aa62e67f4f84b)
 - **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Delete .github/workflows/recent-activity.yml (37ef371)](https://github.com/robotjellyzone/robotjellyzone/commit/37ef371be6841eb80bac5a36c939d68aa2dc915b)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Add workflow to update profile README with activity (1c67902)](https://github.com/robotjellyzone/robotjellyzone/commit/1c67902c8f0081e1ce99c7416171c56dfa0292fb)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Change cron schedule for recent activity workflow (c8e854d)](https://github.com/robotjellyzone/robotjellyzone/commit/c8e854dde8f7c9cde3fbbdfe2a4793742825a046)
-- **2026-12-06** · [robotjellyzone/robotjellyzone](https://github.com/robotjellyzone/robotjellyzone) · [Update README with new badges (69c0a10)](https://github.com/robotjellyzone/robotjellyzone/commit/69c0a10eb5373c9285def88503af9c29e0cced65)
 <!--END_SECTION:commits-->
 ---
 
